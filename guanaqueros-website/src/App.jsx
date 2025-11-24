@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Search, MapPin, Coffee, Home, Camera, ChevronRight, Star, Menu, X, Instagram, Facebook, Phone } from 'lucide-react';
 import { db } from './firebase'; // Importar la configuración de Firebase
 import { collection, getDocs } from 'firebase/firestore'; // Importar funciones de Firestore
+import AdminForm from './AdminForm'; // Importar el componente del formulario de administrador
 
 const App = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -195,6 +196,9 @@ const App = () => {
           </div>
         </div>
       </div>
+
+      {/* Admin Section */}
+      <AdminForm />
 
       {/* Footer Simple */}
       <footer className="bg-slate-900 text-slate-400 py-12 border-t border-slate-800">
